@@ -1,80 +1,80 @@
 {
- "history_from": 202110,
- "trained_on": 114329,
- "tested_on": 4245,
+ "history_from": 202111,
+ "trained_on": 112962,
+ "tested_on": 5389,
  "test_months": [
-  202608,
   202609,
-  202610
+  202610,
+  202611
  ],
- "median_ape_pct": 3.87,
- "mape_pct": 6.53,
- "within_5pct": 59.4,
- "within_10pct": 80.7,
- "mae_sgd": 152932,
+ "median_ape_pct": 5.55,
+ "mape_pct": 10.6,
+ "within_5pct": 47.2,
+ "within_10pct": 62.2,
+ "mae_sgd": 283363,
  "range_band_log": [
-  -0.0701,
-  0.0861
+  -0.0672,
+  0.0843
  ],
- "resale_median_ape_pct": 3.68,
- "resale_within_5pct": 63.2,
- "resale_within_10pct": 86.8,
+ "resale_median_ape_pct": 3.61,
+ "resale_within_5pct": 64.3,
+ "resale_within_10pct": 87.5,
  "by_type": {
   "Apartment": [
-   1961,
-   4.9
+   3189,
+   12.97
   ],
   "Condominium": [
-   1843,
-   3.52
+   1765,
+   3.63
   ],
   "Executive Condominium": [
-   441,
-   2.52
+   435,
+   2.39
   ]
  },
  "by_sale": {
   "new sale": [
-   1043,
-   5.64
+   2358,
+   18.88
   ],
   "sub-sale": [
-   102,
-   3.14
+   92,
+   3.06
   ],
   "resale": [
-   3100,
-   3.68
+   2939,
+   3.61
   ]
  },
  "by_segment": {
   "CCR": [
-   596,
-   4.86
+   583,
+   4.82
   ],
   "OCR": [
-   2445,
-   3.69
+   2479,
+   3.76
   ],
   "RCR": [
-   1204,
-   3.74
+   2327,
+   13.72
   ]
  },
  "importance_pct": {
-  "sqm": 47.0,
-  "project": 16.9,
-  "district": 16.0,
-  "sale": 9.6,
-  "month": 2.3,
-  "seg": 2.3,
-  "lease_left": 2.1,
-  "cbd_km": 1.7,
-  "floor": 0.5,
+  "sqm": 47.5,
+  "project": 16.4,
+  "district": 15.2,
+  "sale": 9.3,
+  "lease_left": 2.7,
+  "seg": 2.5,
+  "month": 2.2,
+  "cbd_km": 2.1,
+  "floor": 0.6,
   "mrt_km": 0.5,
-  "lat": 0.5,
-  "lng": 0.3,
-  "ptype": 0.3,
-  "lease_years": 0.0
+  "lat": 0.4,
+  "lng": 0.4,
+  "ptype": 0.2,
+  "lease_years": 0.1
  }
 }

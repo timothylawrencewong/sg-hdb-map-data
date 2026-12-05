@@ -59,8 +59,8 @@
   ]
  },
  "range_band_log": [
-  -0.0563,
-  0.058
+  -0.0549,
+  0.06
  ],
  "features": [
   "town",
@@ -92,5 +92,5 @@
   "blk_prem_n",
   "blk_prem_any"
  ],
- "trained_through": 202611
+ "trained_through": 202612
 }
